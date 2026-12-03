@@ -1,0 +1,6 @@
+# binários compilados
+*
+!*.*
+!*/
+*.o
+*.out
